@@ -1,6 +1,6 @@
 # File structure
 
-This repo builds several independent Docker images ("stacks"). Each stack lives in its own top-level directory and is versioned separately.
+This repo builds several independent Docker images ("stacks"). Each stack lives in its own top-level directory.
 
 ```text
 dockers/
@@ -11,7 +11,7 @@ dockers/
 │   └── scripts/     # detect-stacks.sh (selects changed stacks)
 └── <stack>/         # one image per directory
     ├── Dockerfile
-    ├── VERSION      # semver, read by CI to tag the image
+    ├── VERSION      # read by CI to tag the image
     ├── compose.yaml
     ├── README.md
     └── scripts/     # stack-specific build / runtime / test scripts
