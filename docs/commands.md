@@ -20,12 +20,6 @@ docker build -f ubuntu-a/Dockerfile .
 docker build -f github-actions-runner-a/Dockerfile .
 ```
 
-## Release a new version
-
-1. Make the change (stack files or shared `scripts/`).
-2. Bump the affected stack's `VERSION` (a shared `scripts/` change bumps every affected stack).
-3. Push to `main`; CI tests the stack and, on success, pushes `ghcr.io/<owner>/<stack>:<version>` and `:latest`.
-
 ## Tests
 
 See [testing.md](./testing.md) for running smoke tests locally and in CI.

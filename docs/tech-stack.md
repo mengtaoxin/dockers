@@ -12,7 +12,7 @@
 ## Build and CI
 
 - **GitHub Actions** on `ubuntu-24.04` runners: `test.yml` on pull requests, `publish.yml` on pushes to `main`.
-- **Docker Buildx** with `docker/build-push-action`; each image is tagged with its semver `VERSION` and `latest`, then pushed to GHCR.
+- **Docker Buildx** with `docker/build-push-action`; each image is tagged with its `VERSION` and `latest`, then pushed to GHCR.
 
 ## Scripting
 
